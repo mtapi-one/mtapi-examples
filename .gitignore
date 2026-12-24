@@ -1,0 +1,5 @@
+.env
+*.dll
+__pycache__/
+bin/
+obj/
