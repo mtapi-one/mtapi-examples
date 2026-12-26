@@ -33,7 +33,7 @@ connected: USD balance 10000.0
 - **Keep the wait before exit.** Docker restarts a container that exits. Without the wait, a wrong password becomes a login attempt every few seconds, and brokers block that.
 - **Another symbol:** change `EURUSD` in `bot.py`. The broker's own ending, such as `EURUSDm`, is found for you. If several names match, the log lists them: write the exact one.
 - **Do not use an Alpine image.** The package installs there, but its runtime does not start.
-- **Pin the version** once it works, for example `pmt4api==1.3.1`, so that a rebuild does not change it.
+- **Pin the version** once it works, for example `pmt4api==5.0.0`, so that a rebuild does not change it.
 
 Step by step, with the reasons: [Run MT5 and MT4 code in Docker on a Linux VPS](https://mtapi.one/docs/guides/deploy-docker-linux-vps).
 
